@@ -46,3 +46,4 @@ Erik: 4-6
 ### Login
 
 5. "¿Cómo hago un login con JWT en Express? Dame un ejemplo de controlador que compruebe el email y la contraseña cifrada con bcryptjs y devuelva un token."
+6. "Dame un ejemplo de middleware en Express que lea el token JWT de la cabecera Authorization y devuelva un 401 si no es válido."

@@ -1,5 +1,6 @@
 import express from "express";
 import healthRoutes from "./routes/healthRoutes.js";
+import authRoutes from "./routes/authRoutes.js";
 import graphqlRoutes from "./routes/graphqlRoutes.js";
 import { notFoundHandler, errorHandler } from "./middlewares/errorHandler.js";
 
@@ -12,6 +13,7 @@ export function createApp() {
 
     app.use(express.json());
     app.use("/api/health", healthRoutes);
+    app.use("/api/auth", authRoutes);
     app.use("/graphql", graphqlRoutes);
 
     app.use(notFoundHandler);

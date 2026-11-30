@@ -40,10 +40,19 @@ Erik: 4-6
 
 ### GraphQL
 
-3. "Dame un ejemplo de esquema GraphQL en JavaScript con type, Query y Mutation para usuarios e intercambios, montado en Express con graphql-http."
-4. "¿Cómo conecto los resolvers de GraphQL con los controladores que ya tengo en Express? Dame un ejemplo sencillo."
+3. Herramienta utilizada: **ChatGPT** (OpenAI).
+"Dame un ejemplo de esquema GraphQL en JavaScript con type, Query y Mutation para usuarios e intercambios, montado en Express con graphql-http."
+4. Herramienta utilizada: **ChatGPT** (OpenAI).
+"¿Cómo conecto los resolvers de GraphQL con los controladores que ya tengo en Express? Dame un ejemplo sencillo."
 
 ### Login
 
-5. "¿Cómo hago un login con JWT en Express? Dame un ejemplo de controlador que compruebe el email y la contraseña cifrada con bcryptjs y devuelva un token."
-6. "Dame un ejemplo de middleware en Express que lea el token JWT de la cabecera Authorization y devuelva un 401 si no es válido."
+5. Herramienta utilizada: **ChatGPT** (OpenAI).
+"¿Cómo hago un login con JWT en Express? Dame un ejemplo de controlador que compruebe el email y la contraseña cifrada con bcryptjs y devuelva un token."
+6. Herramienta utilizada: **ChatGPT** (OpenAI).
+"Dame un ejemplo de middleware en Express que lea el token JWT de la cabecera Authorization y devuelva un 401 si no es válido."
+
+### MongoDB
+
+7. Herramienta utilizada: **ChatGPT** (OpenAI).
+"Dame un ejemplo de conexión a MongoDB con el driver oficial en Node.js, sin Mongoose, leyendo la URI desde un archivo .env."

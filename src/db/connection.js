@@ -8,11 +8,16 @@ let db = null;
 
 /**
  * Abre la conexión con MongoDB (solo la primera vez).
+ * Si hay MONGODB_USERNAME, se identifica con ese usuario y MONGODB_PASSWORD (Atlas).
  * @returns {Promise<import("mongodb").Db>}
  */
 export async function connectDB() {
     if (db) return db;
-    client = new MongoClient(config.mongo.uri, { serverSelectionTimeoutMS: 5000 });
+    const { uri, username, password } = config.mongo;
+    client = new MongoClient(uri, {
+        serverSelectionTimeoutMS: 5000,
+        auth: username ? { username, password } : undefined
+    });
     await client.connect();
     db = client.db(config.mongo.dbName);
     console.log(`Conectado a MongoDB: ${config.mongo.dbName}`);

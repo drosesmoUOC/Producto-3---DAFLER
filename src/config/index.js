@@ -5,7 +5,7 @@ import "dotenv/config";
  * Cada valor se lee del archivo .env (o del entorno) y, si no existe, se usa el valor por defecto.
  * @type {{
  *   host: string, port: number,
- *   mongo: { uri: string, dbName: string },
+ *   mongo: { uri: string, dbName: string, username?: string, password?: string },
  *   jwt: { secret: string, expiresIn: string }
  * }}
  */
@@ -14,7 +14,9 @@ const config = {
     port: Number(process.env.PORT ?? 4000),
     mongo: {
         uri: process.env.MONGO_URI ?? "mongodb://localhost:27017",
-        dbName: process.env.MONGO_DB_NAME ?? "tandemDafler"
+        dbName: process.env.MONGO_DB_NAME ?? "tandemDafler",
+        username: process.env.MONGODB_USERNAME,
+        password: process.env.MONGODB_PASSWORD
     },
     jwt: {
         secret: process.env.JWT_SECRET ?? "dafler-secreto-desarrollo",

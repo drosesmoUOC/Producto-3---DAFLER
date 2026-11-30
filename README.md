@@ -56,3 +56,6 @@ Erik: 4-6
 
 7. Herramienta utilizada: **ChatGPT** (OpenAI).
 "Dame un ejemplo de conexión a MongoDB con el driver oficial en Node.js, sin Mongoose, leyendo la URI desde un archivo .env."
+
+8. Herramienta utilizada: **ChatGPT** (OpenAI).
+"¿Cómo añado un validador $jsonSchema y un índice único en el email a una colección de MongoDB desde Node.js? Dame un ejemplo."

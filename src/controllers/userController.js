@@ -1,3 +1,4 @@
+import bcrypt from "bcryptjs";
 import * as User from "../models/userModel.js";
 import { validate, userRules } from "../utils/validators.js";
 import { notFound, conflict } from "../utils/AppError.js";
@@ -31,6 +32,7 @@ export async function createUser(input) {
     const data = validate(input, userRules);
     data.email = data.email.toLowerCase();
     if (await User.findByEmail(data.email)) throw conflict(`El email ${data.email} ya está registrado.`);
+    data.password = await bcrypt.hash(data.password, 10);
     return toPublic(await User.create(data));
 }
 
@@ -42,6 +44,7 @@ export async function updateUser(id, input) {
         const other = await User.findByEmail(data.email);
         if (other && other.id !== id) throw conflict(`El email ${data.email} ya está registrado.`);
     }
+    if (data.password) data.password = await bcrypt.hash(data.password, 10);
     const user = await User.update(id, data);
     if (!user) throw notFound(`No existe el usuario ${id}.`);
     return toPublic(user);

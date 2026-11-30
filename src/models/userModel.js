@@ -1,9 +1,10 @@
+import bcrypt from "bcryptjs";
 import { users as sampleUsers } from "../data/sampleData.js";
 
-// Persistencia temporal en memoria.
+// Persistencia temporal en memoria (paso 9 del enunciado).
 const users = new Map();
 let nextId = 1;
-sampleUsers.forEach((user) => users.set(String(nextId), { id: String(nextId++), ...user }));
+sampleUsers.forEach((user) => users.set(String(nextId), { id: String(nextId++), ...user, password: bcrypt.hashSync(user.password, 10) }));
 
 /** @returns {Promise<object[]>} Todos los usuarios. */
 export async function findAll() {

@@ -22,9 +22,9 @@ Backend de la plataforma de tándem lingüístico: un servicio web con Express, 
 10. Video explicativo
 
 ### División de las tareas:
-Florian 1-4
-Daniel 
-Erik 
+Florian: 1-3
+Daniel: 7
+Erik: 4-6
 
 ## Uso de IA
 
@@ -37,3 +37,13 @@ Erik
 
 2. Herramienta utilizada: **ChatGPT** (OpenAI).
 "Dame un ejemplo de cómo organizar rutas, controladores y validaciones en Express con JavaScript, cada uno en su carpeta, para un CRUD de usuarios guardados en memoria con un Map."
+
+### GraphQL
+
+3. "Dame un ejemplo de esquema GraphQL en JavaScript con type, Query y Mutation para usuarios e intercambios, montado en Express con graphql-http."
+4. "¿Cómo conecto los resolvers de GraphQL con los controladores que ya tengo en Express? Dame un ejemplo sencillo."
+
+### Login
+
+5. "¿Cómo hago un login con JWT en Express? Dame un ejemplo de controlador que compruebe el email y la contraseña cifrada con bcryptjs y devuelva un token."
+6. "Dame un ejemplo de middleware en Express que lea el token JWT de la cabecera Authorization y devuelva un 401 si no es válido."
